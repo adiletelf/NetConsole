@@ -1,0 +1,8 @@
+# Normalize all text files to LF in repo
+* text=auto
+
+# Force specific files
+*.cs text
+*.ps1 text
+*.sh text eol=lf
+*.bat text eol=crlf

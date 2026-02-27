@@ -1,4 +1,4 @@
-﻿namespace NetConsole;
+namespace NetConsole;
 
 public class HelloService
 {
